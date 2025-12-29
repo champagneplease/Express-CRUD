@@ -1,0 +1,42 @@
+{
+  "artists": [
+    {
+      "id": 1,
+      "name": "Travis Scott",
+      "album": { "title": "Astroworld", "year": 2018 }
+    },
+    {
+      "id": 2,
+      "name": "Drake",
+      "album": { "title": "Scorpion", "year": 2018 }
+    },
+    {
+      "id": 3,
+      "name": "Metro Boomin",
+      "album": { "title": "HEROES & VILLAINS", "year": 2022 }
+    },
+    {
+      "id": 4,
+      "name": "21 Savage",
+      "album": { "title": "I Am > I Was", "year": 2018 }
+    },
+    {
+      "id": 5,
+      "name": "Playboi Carti",
+      "album": { "title": "Whole Lotta Red", "year": 2020 }
+    },
+    {
+      "id": 6,
+      "name": "Mac Miller",
+      "album": { "title": "Circles", "year": 2020 }
+    },
+    {
+      "id": 7,
+      "name": "Kanye West",
+      "album": [
+        { "title": "Graduation", "year": 2007 },
+        { "title": "My Beautiful Dark Twisted Fantasy", "year": 2010 }
+      ]
+    }
+  ]
+}
